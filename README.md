@@ -78,6 +78,7 @@ The Random Forest model reduced MAE by approximately 50% compared with the previ
 
 Data Analytics and Machine Learning Portfolio Project
 
+
 ## Dashboard Screenshots
 
 ### 1. Retail Sales Performance Dashboard
@@ -88,6 +89,7 @@ Data Analytics and Machine Learning Portfolio Project
 
 ### 3. Sales Forecasting Dashboard
 ![Sales Forecasting](screenshots/sales_forecasting.png)
+
 
 ## Additional Documentation
 
