@@ -77,3 +77,20 @@ The Random Forest model reduced MAE by approximately 50% compared with the previ
 ## Author
 
 Data Analytics and Machine Learning Portfolio Project
+
+## Dashboard Screenshots
+
+### 1. Retail Sales Performance Dashboard
+![Sales Overview](screenshots/sales_overview.png)
+
+### 2. Customer Segmentation Dashboard
+![Customer Segmentation](screenshots/customer_segmentation.png)
+
+### 3. Sales Forecasting Dashboard
+![Sales Forecasting](screenshots/sales_forecasting.png)
+
+## Additional Documentation
+
+For detailed methodology, analysis steps, and results, see:
+
+[Project Documentation](docs/PROJECT_DOCUMENTATION.md)
